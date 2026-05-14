@@ -1,0 +1,48 @@
+.main-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 75px;
+}
+.inner-container{
+    height: 355px;
+    width: 228px;
+    border: 1px none;
+    border-radius: 10px;
+    background-color: rgb(204, 246, 246);
+}
+.one,.two,.three{
+    height: 131px;
+    width: 188px;
+    border-radius: 20px 20px 0 0;
+    padding: 20px;
+}
+
+.btn2{
+    width: 111px;
+    padding: 9px;
+    border-radius: 60px;
+    font-size: 9px;
+    background-color: black;
+    color: white;
+    margin-left: 60px;
+    border: none;
+}
+.center{
+    
+    transform: scale(1)rotate(3deg) translateY(-15px);
+}
+.para{
+    text-align: center;
+    font-size: 14px;
+    margin: 11px;
+    color: rgb(126 122 122);
+}
+.pink{
+    background-color: rgb(223, 42, 157);
+    border:1px none;
+}
+.h2{
+    text-align: center;
+    margin-top: -6px;
+}
